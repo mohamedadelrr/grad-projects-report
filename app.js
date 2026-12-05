@@ -77,7 +77,8 @@
       .trim();
   }
 
-  rows.forEach(function (r) { r.dataset.h = norm(hay(r)); });
+  rows.forEach(function (r) { r.dataset.h = norm(hay(r) + ' ' + r.textContent); });
+  if (qEl) qEl.placeholder = 'ابحث بالفريق أو القائد أو الفكرة أو الإشراف أو الملاحظات';
 
   function apply() {
     var q = norm(state.q);
@@ -110,6 +111,11 @@
     var sorted = rows.slice().sort(function (a, b) {
       var va = val(a, key), vb = val(b, key), c;
       if (typeof va === 'number' && typeof vb === 'number') c = va - vb;
+      else if (key === 'name' || key === 'leader') {
+        var la = /^[\u0600-\u06FF]/.test(String(va)) ? 1 : 0, lb = /^[\u0600-\u06FF]/.test(String(vb)) ? 1 : 0;
+        c = la - lb;
+        if (c === 0) c = String(va).localeCompare(String(vb), la ? 'ar' : 'en', { sensitivity: 'base', numeric: true });
+      }
       else c = String(va).localeCompare(String(vb), 'ar');
       if (c === 0) c = (parseInt(a.dataset.n, 10) || 0) - (parseInt(b.dataset.n, 10) || 0);
       return c * dir;
