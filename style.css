@@ -506,3 +506,155 @@ tr.open .note-t{display:block;-webkit-line-clamp:unset}
   .doc-foot{break-inside:avoid}
   .sign{margin-bottom:14pt}
 }
+
+/* ------------------------------------------------------- هاتف (≤ 600px) */
+@media screen and (max-width:600px){
+  body{font-size:14px;line-height:1.65}
+  .sheet{--pad:16px;padding:18px var(--pad) 8px}
+
+  /* الترويسة */
+  .logo-cell{height:40px;padding-inline:14px}
+  .institution{margin-top:12px}
+  .i1{font-size:14px;line-height:1.5}
+  .i2,.i3{font-size:11.5px;line-height:1.55}
+  .doc-head{margin-top:18px}
+  .kicker{font-size:11px}
+  h1{font-size:27px;margin-top:8px;letter-spacing:-.015em}
+  .lede{font-size:13px;line-height:1.7;margin-top:8px}
+
+  .meta{display:block;margin-top:18px}
+  .meta-i,.meta-i:first-child,.meta-i:last-child{
+    display:grid;grid-template-columns:74px minmax(0,1fr);align-items:baseline;column-gap:10px;
+    padding:9px 0;border-inline-start:0;border-top:1px solid var(--line-2);
+  }
+  .meta-i:first-child{border-top:0}
+  .meta dt{margin:0;font-size:11px}
+  .meta dd{display:block}
+  .meta dd b{font-size:13.5px}
+  .meta dd span{display:block;font-size:11.5px;line-height:1.5}
+
+  /* الفهرس */
+  .subnav{margin-top:16px}
+  .subnav-in{height:44px;gap:0}
+  .subnav a{font-size:12.5px;padding:6px 8px}
+  .subnav-in{justify-content:space-between}
+  .print-btn{display:none}
+
+  /* الأقسام */
+  .sec{padding:26px 0;scroll-margin-top:44px}
+  .sec-head{gap:10px}
+  .sec-head h2{font-size:17.5px}
+  .sec-n{font-size:11px}
+  .sec-lede{font-size:13.5px;line-height:1.75;margin-top:10px}
+  .foot-note{font-size:11.5px;margin-top:12px}
+
+  /* المؤشرات */
+  .kpis{margin-top:16px}
+  .kpis--hero .kpi,.kpis--sub .kpi{padding:12px 12px 12px 0;gap:3px}
+  .kpis--hero .kpi:nth-child(odd){border-inline-start:0;padding-inline-start:0}
+  .kpis--hero .kpi:nth-child(even){padding-inline-start:14px}
+  .kpi-l{font-size:11.5px}
+  .kpi-v{font-size:30px}
+  .kpi-c{font-size:10.5px;line-height:1.4}
+  .kpis--sub{grid-template-columns:repeat(3,1fr);border-top:0}
+  .kpis--sub .kpi:nth-child(n){border-inline-start:1px solid var(--line-2);padding:11px 10px 11px 0;padding-inline-start:10px;border-top:0}
+  .kpis--sub .kpi:nth-child(3n+1){border-inline-start:0;padding-inline-start:0}
+  .kpis--sub .kpi:nth-child(n+4){border-top:1px solid var(--line-2)}
+  .kpis--sub .kpi-v{font-size:22px}
+  .kpis--sub .kpi-l{font-size:11px;line-height:1.35}
+
+  .facts{margin-top:18px;border-radius:9px}
+  .fact{
+    display:grid;grid-template-columns:42px minmax(0,1fr);column-gap:12px;align-items:center;
+    padding:10px 14px;
+  }
+  .fact-k{grid-column:2;grid-row:1;font-size:11px}
+  .fact-v{grid-column:1;grid-row:1 / span 2;font-size:22px;text-align:center}
+  .fact-s{grid-column:2;grid-row:2;font-size:11.5px;line-height:1.5}
+
+  /* الحالات */
+  .stack{height:34px;margin-top:18px;border-radius:7px}
+  .seg-n{font-size:11.5px}
+  .stat-table{margin-top:16px;font-size:12px}
+  .stat-table th[scope=col]{white-space:normal;line-height:1.3;font-size:10px;padding-bottom:8px;vertical-align:bottom;text-align:center}
+  .stat-table th[scope=col]:first-child{text-align:right}
+  .stat-table th[scope=col].num{text-align:center}
+  .stat-table tbody th{white-space:nowrap;padding:9px 0;font-size:12px}
+  .stat-table td{padding:9px 2px;text-align:center}
+  .dot{width:7px;height:7px;margin-inline-end:6px}
+
+  /* الإشراف */
+  .sup-grid{margin-top:18px;gap:16px;justify-items:center}
+  .sup-donut{width:148px}
+  .sup-side{width:100%}
+  .lg{padding:9px 0;gap:10px;font-size:13px}
+  .sup-facts{margin-top:10px}
+  .sup-facts .fact{display:block;padding:12px 0 0}
+  .sup-facts .fact + .fact{padding-inline-start:14px}
+  .sup-facts .fact-v{font-size:22px;text-align:right}
+  .sup-facts .fact-k,.sup-facts .fact-s{display:block}
+
+  /* الأحجام */
+  .bars{margin-top:14px}
+  .bar-row{grid-template-columns:82px minmax(0,1fr) 58px;gap:10px;padding:9px 0}
+  .bar-l{font-size:12px}
+  .bar-v{font-size:13px;text-align:left}
+  .bar-u{font-size:10.5px}
+
+  /* لم تُناقش */
+  .pend{margin-top:16px}
+  .pend-b{padding:14px}
+  .pend-v{font-size:26px}
+  .tchips{margin-top:10px;gap:5px}
+  .tchip{font-size:11.5px;padding:3px 9px}
+
+  /* أدوات الجدول */
+  .controls{margin-top:16px;gap:8px}
+  .search{flex:1 1 100%;min-width:0}
+  .search input{height:42px;font-size:13.5px}
+  .filters{flex-wrap:nowrap;overflow-x:auto;margin-inline:calc(-1 * var(--pad));padding-inline:var(--pad);
+    scrollbar-width:none;width:calc(100% + 2 * var(--pad))}
+  .filters::-webkit-scrollbar{display:none}
+  .fchip{flex:none;height:32px;padding:0 11px;font-size:12px}
+  .ctrl-end{margin-top:2px}
+
+  /* بطاقات الفرق */
+  table.teams tbody td.c-n{display:none}
+  .table-wrap{margin-top:12px}
+  table.teams tbody tr{
+    grid-template-columns:minmax(0,1fr) auto;gap:6px 10px;padding:12px 14px;margin-bottom:8px;border-radius:10px;
+  }
+  .t-name{font-size:15px;line-height:1.4}
+  table.teams tbody td.c-status .chip{font-size:11px;padding:3px 9px}
+  table.teams tbody td.c-leader{grid-column:1;grid-row:2;display:flex;flex-direction:column;gap:0}
+  .l-name{font-size:12px}
+  .l-ac{font-size:10.5px}
+  table.teams tbody td.c-mem{grid-column:2;grid-row:2;justify-self:end;align-self:start;font-size:12px;color:var(--ink-2);white-space:nowrap}
+  table.teams tbody td.c-mem::before{content:none}
+  table.teams tbody td.c-mem::after{content:' عضوًا';color:var(--ink-3);font-size:11px}
+  table.teams tbody td.c-idea{grid-row:3;font-size:12.5px;line-height:1.65;padding-top:8px;border-top:1px solid var(--line-2)}
+  table.teams tbody td.c-sup{grid-row:4;font-size:11.5px;line-height:1.55}
+  .sup-l{display:flex;gap:6px;margin:0 0 2px}
+  .sup-l i{display:inline;flex:none;font-size:11px;min-width:34px}
+  .sup-l span{display:block;-webkit-line-clamp:unset;overflow:visible}
+  table.teams tbody td.c-slot{grid-row:5;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px;font-size:11.5px}
+  table.teams tbody td.c-slot::before{font-size:11px}
+  .slot-d{font-size:11.5px}.slot-t,.slot-r{font-size:11px}
+  table.teams tbody td.c-note{grid-row:6;margin-top:2px;padding:9px 11px;border:0;background:#FAF9F5;border-radius:8px}
+  .c-note .note{font-size:12px;line-height:1.7}
+  .note-t{display:-webkit-box;-webkit-line-clamp:3;overflow:hidden}
+  .more{display:inline-block;margin-top:5px;font-size:11.5px}
+  .note-none{font-size:11.5px}
+
+  /* التذييل */
+  .doc-foot{padding-top:20px;margin-top:8px}
+  .sign{gap:16px;margin-bottom:16px}
+  .sign-line{margin-top:18px}
+  .src{font-size:11px;line-height:1.8}
+}
+
+@media screen and (max-width:380px){
+  .subnav a{font-size:12px;padding:6px 5px}
+  h1{font-size:25px}
+  .kpi-v{font-size:28px}
+}
